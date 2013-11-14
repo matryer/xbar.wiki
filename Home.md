@@ -1,1 +1,1 @@
-Welcome to the bitbar-plugins wiki!
+  * Jump into our [User Guide](https://github.com/matryer/bitbar-plugins/wiki/User-Guide)
