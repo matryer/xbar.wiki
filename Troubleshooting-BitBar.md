@@ -2,7 +2,7 @@
 
 #### Make sure you have selected a plugin directory
 
-  1. Select `Change plugin directory...`
+  1. Select `Change Plugin Folder...`
   1. Select a folder in your user folder (or anywhere you like), you can make a new one if you want to.
 
 #### Make sure all your plugins have permission to execute
